@@ -1,63 +1,20 @@
-# Notes App
+🚀 **Notes Management App | Full-Stack Project**
 
-A small full-stack notes application built with TanStack Start, React, Drizzle ORM, PostgreSQL/Neon, Zod, and nanoid.
+I built a full-stack Notes Management Application using **TanStack Start, React, Drizzle ORM, PostgreSQL (Neon), and Zod**.
 
-## Features
+**Key Features:**
+- User registration and login
+- Create, edit, and delete notes
+- Search notes by title and content
+- Filter notes using PERSONAL, WORK, and IDEA tags
+- Server-side validation using Zod
+- Responsive interface with loading and error states
 
-- Create, read, update, and delete notes
-- Server-side Zod validation
-- SQL-side search across title and body using PostgreSQL `ILIKE`
-- Tag filtering for `PERSONAL`, `WORK`, and `IDEA`
-- Search and tag state persisted in the URL
-- No full-page reloads after CRUD mutations
-- Responsive UI with loading, empty, and error states
-- 18 seed notes
-- PostgreSQL connection kept on the server
-- SSR disabled for the notes route
+**Tech Stack:**  
+TanStack Start | React | Drizzle ORM | PostgreSQL | Neon | Zod
 
-## Requirements
+🔗 **Live Demo:** https://notes-app.s4t33sh.workers.dev/login
 
-- Node.js 22+
-- PostgreSQL database (Neon works well)
+💻 **GitHub Repository:** https://github.com/sateesh3901/notes-app
 
-## Setup
-
-```bash
-npm install
-```
-
-Create `.env` locally:
-
-```env
-DATABASE_URL=your-postgresql-connection-string
-```
-
-Run the Drizzle migration:
-
-```bash
-npm run db:migrate
-```
-
-Seed the database once:
-
-```bash
-npm run seed
-```
-
-Start development:
-
-```bash
-npm run dev
-```
-
-## Useful commands
-
-```bash
-npm run dev
-npm run build
-npm run db:generate
-npm run db:migrate
-npm run seed
-```
-
-`.env` is ignored by Git. Commit `.env.example`, never the real database URL.
+Built as a hands-on project to strengthen my full-stack development and backend skills.
